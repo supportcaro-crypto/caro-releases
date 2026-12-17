@@ -1,0 +1,17 @@
+# Secrets and local signing material
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+*.key
+*firebase-adminsdk*.json
+*service-account*.json
+*.local.json
+
+# Local metadata
+.DS_Store
+Thumbs.db
